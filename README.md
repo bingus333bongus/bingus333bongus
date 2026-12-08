@@ -13,4 +13,4 @@
         🧇 
           <a href="https://bingus333bongus.atabook.org">atabook</a> 
 
-<p align="center"><img src="https://bingus333b0ngus.carrd.co/assets/images/image02.gif?v=d7885913" width="350" title="fionna"></p>
+<p align="center"><img src=https://bingus333b0ngus.carrd.co/assets/images/image02.gif?v=4a057ab3 width="350" title="fionna"></p>
