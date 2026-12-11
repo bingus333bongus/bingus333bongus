@@ -7,7 +7,7 @@
 </p>
 
 <p align="center"> 
-  <a href=["https://bingus333bongus.straw.page"](https://ch33symichael.straw.page)](https://ch33symichael.straw.page)>strawpage</a> 
+  <a href=["https://bingus333bongus.straw.page"](https://ch33symichael.straw.page) 
         ⭐ 
           <a href="https://bingus333bongus.atabook.org">atabook</a> 
 
